@@ -1,0 +1,9 @@
+body{margin:0;font-family:"Amiri",Georgia,serif;background:#081c22;color:#f3efe3;line-height:1.8}
+main{max-width:760px;margin:0 auto;padding:48px 24px}
+h1,h2{color:#e8d6a0;font-weight:700}
+a{color:#e8d6a0}
+header{text-align:center}
+header img{width:140px;border-radius:50%}
+.ayah{font-size:1.6rem;color:#fff}
+footer{opacity:.7;font-size:.9rem;text-align:center;margin-top:48px}
+[dir=ltr]{text-align:left}
